@@ -7,11 +7,11 @@ The authoritative, user-facing versions of Corm's legal documents live inside th
 ## Contents
 
 - `index.html` — landing page linking to each document.
-- `privacy/index.html` — Corm Privacy Policy, **Version 1.0, Effective November 22, 2026**. Served at `/privacy` (no trailing `.html`).
+- `privacy/index.html` — Corm Privacy Policy, **Version 1.0, Effective November 26, 2026**. Served at `/privacy` (no trailing `.html`).
 - `privacy.html` — legacy flat path for the Privacy Policy, kept so older `/privacy.html` links still resolve.
-- `terms/index.html` — Corm Terms of Service, **Version 1.0, Effective November 22, 2026**. Served at `/terms`.
-- `disclaimer/index.html` — Corm Food Safety & Dietary Disclaimer, **Version 1.0, Effective November 22, 2026**. Served at `/disclaimer`. Hosted because the Terms incorporate it by reference — a document users are bound by must be reachable outside the app.
-- `health-data/index.html` — Corm Consumer Health Data Privacy Policy, **Version 1.0, Effective November 22, 2026**. Served at `/health-data`. Its master is `Corm/Resources/ConsumerHealthDataPolicy.txt` in the app repository.
+- `terms/index.html` — Corm Terms of Service, **Version 1.0, Effective November 26, 2026**. Served at `/terms`.
+- `disclaimer/index.html` — Corm Food Safety & Dietary Disclaimer, **Version 1.0, Effective November 26, 2026**. Served at `/disclaimer`. Hosted because the Terms incorporate it by reference — a document users are bound by must be reachable outside the app.
+- `health-data/index.html` — Corm Consumer Health Data Privacy Policy, **Version 1.0, Effective November 26, 2026**. Served at `/health-data`. Its master is `Corm/Resources/ConsumerHealthDataPolicy.txt` in the app repository.
 - `support/index.html` — Support page (contact, common questions). Served at `/support`.
 - `CNAME` — GitHub Pages custom domain: `legal.cormtechnologies.com`.
 - `.nojekyll` — disable Jekyll processing (we serve raw HTML).
@@ -19,7 +19,7 @@ The authoritative, user-facing versions of Corm's legal documents live inside th
 
 ## Source of truth
 
-The HTML in this repo is rendered from the source documents held in the Corm iOS app repository at `Corm/Resources/*.txt` — the binding copies shown at the in-app agreement screen (the Terms of Service and the Food Safety & Dietary Disclaimer, which users accept there, and the Privacy Policy, which users confirm they have read; each Version 1.0, Effective November 22, 2026). The Consumer Health Data Privacy Policy (same version and date) is read in the app under Profile → About and is not accepted at that screen. The root-level `.docx` suite in the app repository is regenerated from the same masters. When a document is revised and counsel re-approves it, regenerate the corresponding HTML here and bump the Effective Date and Version in both places.
+The HTML in this repo is rendered from the source documents held in the Corm iOS app repository at `Corm/Resources/*.txt` — the binding copies shown at the in-app agreement screen (the Terms of Service and the Food Safety & Dietary Disclaimer, which users accept there, and the Privacy Policy, which users confirm they have read; each Version 1.0, Effective November 26, 2026). The Consumer Health Data Privacy Policy (same version and date) is read in the app under Profile → About and is not accepted at that screen. The root-level `.docx` suite in the app repository is regenerated from the same masters. When a document is revised and counsel re-approves it, regenerate the corresponding HTML here and bump the Effective Date and Version in both places.
 
 ## How updates are published
 
