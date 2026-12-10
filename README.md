@@ -7,13 +7,13 @@ The authoritative, user-facing versions of Corm's legal documents live inside th
 ## Contents
 
 - `index.html` — landing page linking to each document.
-- `privacy/index.html` — Corm Privacy Policy, **Version 1.0, Effective December 4, 2026**. Served at `/privacy` (no trailing `.html`).
+- `privacy/index.html` — Corm Privacy Policy, **Version 1.0, Effective December 10, 2026**. Served at `/privacy` (no trailing `.html`).
 - `privacy.html` — legacy flat path for the Privacy Policy, kept so older `/privacy.html` links still resolve.
-- `terms/index.html` — Corm Terms of Service, **Version 1.0, Effective December 4, 2026**. Served at `/terms`.
+- `terms/index.html` — Corm Terms of Service, **Version 1.0, Effective December 10, 2026**. Served at `/terms`.
 - `disclaimer/index.html` — Corm Food Safety & Dietary Disclaimer, **Version 1.0, Effective November 26, 2026**. Served at `/disclaimer`. Hosted because the Terms incorporate it by reference — a document users are bound by must be reachable outside the app.
 - `health-data/index.html` — the page that links the two Consumer Health Data Privacy Policies. Served at `/health-data`; it holds no policy text.
-- `health-data/washington/index.html` — Corm Washington Consumer Health Data Privacy Policy, **Version 1.0, Effective December 4, 2026**. Served at `/health-data/washington/`. Its master is `Corm/Resources/WashingtonConsumerHealthDataPolicy.txt` in the app repository.
-- `health-data/nevada/index.html` — Corm Nevada Consumer Health Data Privacy Policy, **Version 1.0, Effective December 4, 2026**. Served at `/health-data/nevada/`. Its master is `Corm/Resources/NevadaConsumerHealthDataPolicy.txt` in the app repository.
+- `health-data/washington/index.html` — Corm Washington Consumer Health Data Privacy Policy, **Version 1.0, Effective December 10, 2026**. Served at `/health-data/washington/`. Its master is `Corm/Resources/WashingtonConsumerHealthDataPolicy.txt` in the app repository.
+- `health-data/nevada/index.html` — Corm Nevada Consumer Health Data Privacy Policy, **Version 1.0, Effective December 10, 2026**. Served at `/health-data/nevada/`. Its master is `Corm/Resources/NevadaConsumerHealthDataPolicy.txt` in the app repository.
 - `support/index.html` — Support page (contact, common questions). Served at `/support`.
 - `CNAME` — GitHub Pages custom domain: `legal.cormtechnologies.com`.
 - `.nojekyll` — disable Jekyll processing (we serve raw HTML).
@@ -21,7 +21,7 @@ The authoritative, user-facing versions of Corm's legal documents live inside th
 
 ## Source of truth
 
-The HTML in this repo is rendered from the source documents held in the Corm iOS app repository at `Corm/Resources/*.txt` — the binding copies shown at the in-app agreement screen (the Terms of Service and the Food Safety & Dietary Disclaimer, which users accept there, and the Privacy Policy, which users confirm they have read; the Terms and the Privacy Policy Version 1.0, Effective December 4, 2026; the Disclaimer Version 1.0, Effective November 26, 2026). The Washington and Nevada Consumer Health Data Privacy Policies (each Version 1.0, Effective December 4, 2026) are read in the app under Profile → About and are not accepted at that screen. The root-level `.docx` suite in the app repository is regenerated from the same masters. When a document is revised and counsel re-approves it, regenerate the corresponding HTML here and bump the Effective Date and Version in both places.
+The HTML in this repo is rendered from the source documents held in the Corm iOS app repository at `Corm/Resources/*.txt` — the binding copies shown at the in-app agreement screen (the Terms of Service and the Food Safety & Dietary Disclaimer, which users accept there, and the Privacy Policy, which users confirm they have read; the Terms and the Privacy Policy Version 1.0, Effective December 10, 2026; the Disclaimer Version 1.0, Effective November 26, 2026). The Washington and Nevada Consumer Health Data Privacy Policies (each Version 1.0, Effective December 10, 2026) are read in the app under Profile → About and are not accepted at that screen. The root-level `.docx` suite in the app repository is regenerated from the same masters. When a document is revised and counsel re-approves it, regenerate the corresponding HTML here and bump the Effective Date and Version in both places.
 
 ## How updates are published
 
